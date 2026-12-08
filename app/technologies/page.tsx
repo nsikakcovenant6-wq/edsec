@@ -1,10 +1,10 @@
 import Link from "next/link";
 import {
   ArrowRight, ArrowUpRight, Activity, Boxes, BriefcaseBusiness, Building2,
-  CalendarClock, CarFront, ChartNoAxesCombined, CheckCircle2, Cloud,
+  CalendarClock, ChartNoAxesCombined, CheckCircle2, Cloud,
   Code2, Factory, GraduationCap, HeartPulse, Hotel, Landmark, Laptop,
-  LifeBuoy, LockKeyhole, Package, PlugZap, ShoppingCart, Smartphone,
-  Truck, Users, Workflow, Wrench, Zap,
+  LifeBuoy, LockKeyhole, Package, ShoppingCart, Smartphone,
+  Truck, Users, Wrench, Zap,
 } from "lucide-react";
 
 const categories = [
