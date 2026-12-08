@@ -11,18 +11,18 @@ import EdsecAI from "@/components/EdsecAI";
 export const metadata: Metadata = {
   metadataBase: new URL("https://edsecict.com"),
   title: {
-    default: "EDSEC ICT INSTITUTE",
-    template: "%s | EDSEC ICT INSTITUTE",
+    default: "EDSEC | Academy, Technologies & Business Solutions",
+    template: "%s | EDSEC",
   },
 
   description:
-    "EDSEC — Educational Services Consultancy. Practical technology education, digital skills and technology solutions.",
+    "EDSEC brings together Academy professional training, Technologies software development and Business Solutions IT support, cybersecurity, consulting and implementation.",
 
   openGraph: {
     type: "website",
     siteName: "EDSEC ICT Institute",
-    title: "EDSEC ICT Institute — Innovate. Educate. Elevate.",
-    description: "Practical ICT training, school digital platforms and technology solutions in Nigeria.",
+    title: "EDSEC — Academy, Technologies & Business Solutions",
+    description: "Professional ICT training, school management systems, business software, cybersecurity and technology services in Nigeria.",
     url: "https://edsecict.com",
   },
   twitter: { card: "summary_large_image" },
