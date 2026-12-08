@@ -96,6 +96,7 @@ export default async function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2 lg:hidden">
+          <Link href="/#divisions" className="hidden rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-semibold text-slate-700 sm:inline-flex">Divisions</Link>
           <Link href="/school-management-system" className="rounded-lg bg-blue-600 px-2.5 py-2 text-xs font-bold text-white">Schools</Link>
           {!user ? (
             <>
