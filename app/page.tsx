@@ -1777,6 +1777,7 @@ export default function HomePage() {
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-400">One organisation. Three areas of impact.</p>
             <h2 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">Technology, from learning to implementation.</h2>
             <p className="mt-6 text-lg leading-8 text-slate-300">EDSEC brings together technology education, software development and professional IT services to help individuals, schools and organisations move forward with confidence.</p>
+            <Link href="/hub" className="mt-7 inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-cyan-300/10 px-5 py-3 text-sm font-bold text-cyan-200 transition hover:bg-cyan-300/20">Explore the EDSEC Technology Hub <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
           <div className="grid gap-6 lg:grid-cols-3">
             <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-2xl shadow-black/10 transition duration-300 hover:-translate-y-1 hover:border-blue-400/50 hover:bg-white/[0.09] sm:p-8">
