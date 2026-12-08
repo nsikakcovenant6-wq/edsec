@@ -1795,13 +1795,13 @@ export default function HomePage() {
               <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-500/15 text-cyan-300"><Code2 className="h-7 w-7" /></div>
               <p className="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-cyan-300">02 / Digital products</p>
               <h3 className="mt-3 text-2xl font-bold">EDSEC Technologies</h3>
-              <p className="mt-4 min-h-20 text-sm leading-7 text-slate-300">Design, build and implement dependable digital products that solve operational and business challenges.</p>
+              <p className="mt-4 min-h-20 text-sm leading-7 text-slate-300">Custom software, enterprise systems, websites, mobile apps and automation built around the way organisations work.</p>
               <ul className="mt-6 space-y-3 text-sm text-slate-200">
-                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> School management systems</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> ERP, CRM, HR, finance and school systems</li>
                 <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> Business software and enterprise applications</li>
                 <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> Websites, platforms and workflow automation</li>
               </ul>
-              <Link href="/school-management-system" className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition group-hover:gap-3">Explore our technology <ArrowUpRight className="h-4 w-4" /></Link>
+              <Link href="/technologies" className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition group-hover:gap-3">Explore our technology <ArrowUpRight className="h-4 w-4" /></Link>
             </article>
             <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-2xl shadow-black/10 transition duration-300 hover:-translate-y-1 hover:border-violet-400/50 hover:bg-white/[0.09] sm:p-8">
               <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-500/15 text-violet-300"><ShieldCheck className="h-7 w-7" /></div>
