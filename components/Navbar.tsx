@@ -54,6 +54,8 @@ export default async function Navbar() {
             Home
           </Link>
 
+          <Link href="/#divisions" className="text-sm font-medium text-slate-600 transition hover:text-blue-600">Our Divisions</Link>
+
           <Link href="/courses" className="text-sm font-medium text-slate-600 transition hover:text-blue-600">
             Courses
           </Link>
