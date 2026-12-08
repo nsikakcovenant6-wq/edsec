@@ -14,6 +14,10 @@ const platformLinks = [
 ];
 
 const companyLinks = [
+  { label: "Our Divisions", href: "/#divisions" },
+  { label: "EDSEC Academy", href: "/courses" },
+  { label: "EDSEC Technologies", href: "/school-management-system" },
+  { label: "EDSEC Business Solutions", href: "/services" },
   { label: "About EDSEC", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Corporate Training", href: "/corporate-training" },
