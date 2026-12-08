@@ -1,8 +1,7 @@
 import Link from "next/link";
 import {
-  ArrowRight, ArrowUpRight, BookOpen, Boxes, BriefcaseBusiness,
-  Code2, Compass, Cpu, GraduationCap, Lightbulb, Network,
-  Rocket, ShieldCheck, Sparkles, Users, Wrench,
+  ArrowRight, ArrowUpRight, BookOpen, Code2, GraduationCap,
+  Lightbulb, Network, Rocket, ShieldCheck, Sparkles, Users,
 } from "lucide-react";
 
 const pathways = [
