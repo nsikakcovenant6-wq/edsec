@@ -1764,6 +1764,63 @@ export default function HomePage() {
       </section>
 
       {/* ============================================================
+          EDSEC BUSINESS DIVISIONS
+      ============================================================ */}
+      <section id="divisions" className="relative overflow-hidden bg-slate-950 py-24 text-white sm:py-32">
+        <div className="pointer-events-none absolute inset-0">
+          <div className="absolute -left-40 top-10 h-96 w-96 rounded-full bg-blue-600/15 blur-3xl" />
+          <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl" />
+          <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: "linear-gradient(rgba(255,255,255,.8) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.8) 1px, transparent 1px)", backgroundSize: "48px 48px" }} />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
+          <div className="mx-auto mb-14 max-w-3xl text-center">
+            <p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-400">One organisation. Three areas of impact.</p>
+            <h2 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">Technology, from learning to implementation.</h2>
+            <p className="mt-6 text-lg leading-8 text-slate-300">EDSEC brings together technology education, software development and professional IT services to help individuals, schools and organisations move forward with confidence.</p>
+          </div>
+          <div className="grid gap-6 lg:grid-cols-3">
+            <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-2xl shadow-black/10 transition duration-300 hover:-translate-y-1 hover:border-blue-400/50 hover:bg-white/[0.09] sm:p-8">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/15 text-blue-300"><GraduationCap className="h-7 w-7" /></div>
+              <p className="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-blue-300">01 / Education</p>
+              <h3 className="mt-3 text-2xl font-bold">EDSEC Academy</h3>
+              <p className="mt-4 min-h-20 text-sm leading-7 text-slate-300">Build practical digital skills and professional capabilities through structured learning and hands-on experience.</p>
+              <ul className="mt-6 space-y-3 text-sm text-slate-200">
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-blue-300" /> ICT and professional courses</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-blue-300" /> Corporate training programmes</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-blue-300" /> Online learning and certification preparation</li>
+              </ul>
+              <Link href="/courses" className="mt-8 inline-flex items-center gap-2 font-semibold text-blue-300 transition group-hover:gap-3">Explore the Academy <ArrowUpRight className="h-4 w-4" /></Link>
+            </article>
+            <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-2xl shadow-black/10 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/50 hover:bg-white/[0.09] sm:p-8">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-500/15 text-cyan-300"><Code2 className="h-7 w-7" /></div>
+              <p className="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-cyan-300">02 / Digital products</p>
+              <h3 className="mt-3 text-2xl font-bold">EDSEC Technologies</h3>
+              <p className="mt-4 min-h-20 text-sm leading-7 text-slate-300">Design, build and implement dependable digital products that solve operational and business challenges.</p>
+              <ul className="mt-6 space-y-3 text-sm text-slate-200">
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> School management systems</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> Business software and enterprise applications</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" /> Websites, platforms and workflow automation</li>
+              </ul>
+              <Link href="/school-management-system" className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition group-hover:gap-3">Explore our technology <ArrowUpRight className="h-4 w-4" /></Link>
+            </article>
+            <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-2xl shadow-black/10 transition duration-300 hover:-translate-y-1 hover:border-violet-400/50 hover:bg-white/[0.09] sm:p-8">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-500/15 text-violet-300"><ShieldCheck className="h-7 w-7" /></div>
+              <p className="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-violet-300">03 / IT services</p>
+              <h3 className="mt-3 text-2xl font-bold">EDSEC Business Solutions</h3>
+              <p className="mt-4 min-h-20 text-sm leading-7 text-slate-300">Practical technology support and advisory services that help organisations operate securely and efficiently.</p>
+              <ul className="mt-6 space-y-3 text-sm text-slate-200">
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-violet-300" /> IT support and networking</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-violet-300" /> Cybersecurity and technology consulting</li>
+                <li className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-violet-300" /> Software implementation and maintenance</li>
+              </ul>
+              <Link href="/services" className="mt-8 inline-flex items-center gap-2 font-semibold text-violet-300 transition group-hover:gap-3">Explore business services <ArrowUpRight className="h-4 w-4" /></Link>
+            </article>
+          </div>
+          <p className="mt-10 text-center text-sm text-slate-400">Innovate. Educate. Elevate.</p>
+        </div>
+      </section>
+
+      {/* ============================================================
           STUDENT PORTAL
       ============================================================ */}
 
