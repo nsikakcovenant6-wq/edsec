@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, GraduationCap, Code2, Building2, BookOpenCheck, Award, MonitorCog, Workflow, ShieldCheck, Network, Headset, Settings2 } from "lucide-react";
+import { ArrowUpRight, GraduationCap, Code2, Building2, BookOpenCheck, Award, MonitorCog, Workflow, Settings2 } from "lucide-react";
 
 const divisions = [
   {
