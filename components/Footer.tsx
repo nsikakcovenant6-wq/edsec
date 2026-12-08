@@ -14,6 +14,7 @@ const platformLinks = [
 ];
 
 const companyLinks = [
+  { label: "Technology Hub", href: "/hub" },
   { label: "Our Divisions", href: "/#divisions" },
   { label: "EDSEC Academy", href: "/courses" },
   { label: "EDSEC Technologies", href: "/technologies" },
