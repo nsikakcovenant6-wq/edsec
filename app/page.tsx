@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import EdsecExperienceShowcase from "@/components/EdsecExperienceShowcase";
+import EdsecDivisions from "@/components/EdsecDivisions";
 import {
   ArrowUpRight,
   Award,
@@ -1707,6 +1708,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <EdsecDivisions />
 
       {/* ============================================================
           SERVICES
